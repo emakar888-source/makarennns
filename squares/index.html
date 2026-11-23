@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лента квадратиков</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #f4f6fb;
+    }
+
+    .feed {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+      padding: 16px;
+    }
+
+    .square {
+      width: 120px;
+      height: 120px;
+      background: #4263eb;
+    }
+
+    .square--pinned {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      background: #c92a2a;
+      color: white;
+      font: 14px system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <main class="feed" aria-label="Лента квадратиков"></main>
+  <div class="square square--pinned">Закреплён</div>
+
+  <script>
+    const feed = document.querySelector('.feed');
+    const squareCount = 40;
+
+    for (let i = 0; i < squareCount; i++) {
+      const square = document.createElement('div');
+      square.className = 'square';
+      feed.append(square);
+    }
+  </script>
+</body>
+</html>
