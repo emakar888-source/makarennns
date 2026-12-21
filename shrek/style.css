@@ -1,0 +1,56 @@
+/* Основные стили */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #23351d;
+  background: #fffbea;
+}
+
+h1 {
+  font-size: 70px;
+  margin: 10px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: orange;
+}
+
+/* Меню и фон разделов */
+nav, #home {
+  background: #203d28;
+  color: white;
+}
+
+nav {
+  padding: 15px 0;
+}
+
+nav a {
+  margin: 5px;
+}
+
+/* Разделы */
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+img {
+  width: 90%;
+  max-width: 650px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
